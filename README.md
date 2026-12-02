@@ -41,7 +41,7 @@
 ### 🟦 Модуль 1. Процеси розробки, Jira та фундамент теорії QA (Дні 01–15)
 - [x] [**День 01:** Вступ до SDLC та класичні моделі розробки ПЗ (Waterfall, V-Model, Spiral, Hybrid)](./01-sdlc-agile-and-jira/notes/day-01.md)
 - [x] [**День 02:** Філософія та цінності Agile, фреймворк Scrum та метод Kanban](./01-sdlc-agile-and-jira/notes/day-02.md)
-- [ ] [**День 03:** Ролі та Scrum-мітинги](./01-sdlc-agile-and-jira/notes/day-03.md)
+- [x] [**День 03:** Ролі та Scrum-Церемонії](./01-sdlc-agile-and-jira/notes/day-03.md)
 - [ ] [**День 04:** Артефакти Scrum та критерії готовності і приймання задач (DoR / DoD)](./01-sdlc-agile-and-jira/notes/day-04.md)
 - [ ] [**День 05:** Налаштування та кастомізація Jira](./01-sdlc-agile-and-jira/notes/day-05.md)
 - [ ] [**День 06:** Написання User Story та Acceptance Criteria](./01-sdlc-agile-and-jira/notes/day-06.md)
