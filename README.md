@@ -18,9 +18,9 @@
 
 > Швидкий доступ до виконаних практичних робіт та реальних QA-артефактів *(посилання додаються по мірі виконання практичних блоків)*:
 
-* **Управління процесами та Jira:**
+* * **Управління процесами та Jira:**
   * [Налаштування Scrum-дошки, колонок та кастомного Workflow (Epic, User Story, Task, Bug)](./01-sdlc-agile-and-jira/notes/day-05.md)
-  * Декомпозиція епіків, написання User Story та Acceptance Criteria у форматі Gherkin
+  * [Декомпозиція епіків, написання User Story та Acceptance Criteria (Rule-oriented та BDD / Gherkin)](./01-sdlc-agile-and-jira/notes/day-06.md)
 * **Тест-дизайн та документація:**
   * Тестування вимог (ТЗ/SRS) та UI/UX-макетів у Figma
   * Матриці тест-дизайну: EP, BVA, Decision Table, Pairwise (PICT), State Transition
@@ -44,7 +44,7 @@
 - [x] [**День 03:** Ролі та Scrum-церемонії](./01-sdlc-agile-and-jira/notes/day-03.md)
 - [x] [**День 04:** Артефакти Scrum та критерії готовності і приймання задач (DoR / DoD)](./01-sdlc-agile-and-jira/notes/day-04.md)
 - [x] [**День 05:** Налаштування та кастомізація Jira](./01-sdlc-agile-and-jira/notes/day-05.md)
-- [ ] [**День 06:** Написання User Story та Acceptance Criteria](./01-sdlc-agile-and-jira/notes/day-06.md)
+- [x] [**День 06:** Написання User Story та Acceptance Criteria](./01-sdlc-agile-and-jira/notes/day-06.md)
 - [ ] [**День 07:** Практика з тестування вимог та макетів у Figma](./01-sdlc-agile-and-jira/notes/day-07.md)
 - [ ] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
 - [ ] [**День 09:** Метрики Agile та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
