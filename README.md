@@ -46,7 +46,7 @@
 - [x] [**День 05:** Налаштування та кастомізація Jira](./01-sdlc-agile-and-jira/notes/day-05.md)
 - [x] [**День 06:** Написання User Story та Acceptance Criteria](./01-sdlc-agile-and-jira/notes/day-06.md)
 - [x] [**День 07:** Практика з тестування вимог та макетів у Figma](./01-sdlc-agile-and-jira/notes/day-07.md)
-- [ ] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
+- [x] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
 - [ ] [**День 09:** Метрики Agile та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
 - [ ] [**День 10:** Базова термінологія QA (QA, QC, Testing, Error → Defect → Failure)](./01-sdlc-agile-and-jira/notes/day-10.md)
 - [ ] [**День 11:** 7 фундаментальних принципів тестування](./01-sdlc-agile-and-jira/notes/day-11.md)
