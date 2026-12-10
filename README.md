@@ -21,6 +21,7 @@
 * * **Управління процесами та Jira:**
   * [Налаштування Scrum-дошки, колонок та кастомного Workflow (Epic, User Story, Task, Bug)](./01-sdlc-agile-and-jira/notes/day-05.md)
   * [Декомпозиція епіків, написання User Story та Acceptance Criteria (Rule-oriented та BDD / Gherkin)](./01-sdlc-agile-and-jira/notes/day-06.md)
+  * [Налаштування зв'язків задач (`is blocked by`, `relates to`) та JQL-пошук заблокованих задач у проєкті `ECP`](./01-sdlc-agile-and-jira/notes/day-09.md)
 * **Тест-дизайн та документація:**
   * [Статичне тестування та рев'ю UI/UX-макетів у Figma (специфікації компонента, пошук дефектів та QA-коментарі)](./01-sdlc-agile-and-jira/notes/day-07.md)
   * Матриці тест-дизайну: EP, BVA, Decision Table, Pairwise (PICT), State Transition
@@ -47,7 +48,7 @@
 - [x] [**День 06:** Написання User Story та Acceptance Criteria](./01-sdlc-agile-and-jira/notes/day-06.md)
 - [x] [**День 07:** Практика з тестування вимог та макетів у Figma](./01-sdlc-agile-and-jira/notes/day-07.md)
 - [x] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
-- [ ] [**День 09:** Метрики Agile та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
+- [x] [**День 09:** Метрики Agile, зв'язки задач та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
 - [ ] [**День 10:** Базова термінологія QA (QA, QC, Testing, Error → Defect → Failure)](./01-sdlc-agile-and-jira/notes/day-10.md)
 - [ ] [**День 11:** 7 фундаментальних принципів тестування](./01-sdlc-agile-and-jira/notes/day-11.md)
 - [ ] [**День 12:** Життєвий цикл тестування (STLC) та інтеграція з SDLC](./01-sdlc-agile-and-jira/notes/day-12.md)
