@@ -18,7 +18,7 @@
 
 > Швидкий доступ до виконаних практичних робіт та реальних QA-артефактів *(посилання додаються по мірі виконання практичних блоків)*:
 
-* * **Управління процесами та Jira:**
+* **Управління процесами та Jira:**
   * [Налаштування Scrum-дошки, колонок та кастомного Workflow (Epic, User Story, Task, Bug)](./01-sdlc-agile-and-jira/notes/day-05.md)
   * [Декомпозиція епіків, написання User Story та Acceptance Criteria (Rule-oriented та BDD / Gherkin)](./01-sdlc-agile-and-jira/notes/day-06.md)
   * [Налаштування зв'язків задач (`is blocked by`, `relates to`) та JQL-пошук заблокованих задач у проєкті `ECP`](./01-sdlc-agile-and-jira/notes/day-09.md)
@@ -49,7 +49,7 @@
 - [x] [**День 07:** Практика з тестування вимог та макетів у Figma](./01-sdlc-agile-and-jira/notes/day-07.md)
 - [x] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
 - [x] [**День 09:** Метрики Agile, зв'язки задач та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
-- [ ] [**День 10:** Базова термінологія QA (QA, QC, Testing, Error → Defect → Failure)](./01-sdlc-agile-and-jira/notes/day-10.md)
+- [x] [**День 10:** Базова термінологія QA та етапи виникнення збоїв](./01-sdlc-agile-and-jira/notes/day-10.md)
 - [ ] [**День 11:** 7 фундаментальних принципів тестування](./01-sdlc-agile-and-jira/notes/day-11.md)
 - [ ] [**День 12:** Життєвий цикл тестування (STLC) та інтеграція з SDLC](./01-sdlc-agile-and-jira/notes/day-12.md)
 - [ ] [**День 13:** Класифікація видів тестування. Частина 1 (Функціональне/Нефункціональне, Ящики)](./01-sdlc-agile-and-jira/notes/day-13.md)
