@@ -50,7 +50,7 @@
 - [x] [**День 08:** Оцінка задач (Estimation, Story Points, Planning Poker)](./01-sdlc-agile-and-jira/notes/day-08.md)
 - [x] [**День 09:** Метрики Agile, зв'язки задач та JQL-пошук](./01-sdlc-agile-and-jira/notes/day-09.md)
 - [x] [**День 10:** Базова термінологія QA та етапи виникнення збоїв](./01-sdlc-agile-and-jira/notes/day-10.md)
-- [ ] [**День 11:** 7 фундаментальних принципів тестування](./01-sdlc-agile-and-jira/notes/day-11.md)
+- [x] [**День 11:** 7 фундаментальних принципів тестування](./01-sdlc-agile-and-jira/notes/day-11.md)
 - [ ] [**День 12:** Життєвий цикл тестування (STLC) та інтеграція з SDLC](./01-sdlc-agile-and-jira/notes/day-12.md)
 - [ ] [**День 13:** Класифікація видів тестування. Частина 1 (Функціональне/Нефункціональне, Ящики)](./01-sdlc-agile-and-jira/notes/day-13.md)
 - [ ] [**День 14:** Класифікація видів тестування. Частина 2 (Рівні тестування)](./01-sdlc-agile-and-jira/notes/day-14.md)
