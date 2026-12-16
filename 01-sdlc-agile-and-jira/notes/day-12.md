@@ -73,7 +73,7 @@ flowchart LR
         T1["1. Requirement Analysis<br/>(Аналіз вимог до старту коду)"] --> T2["2. Test Planning<br/>(Планування, ризики, Test Plan)"]
         T2 --> T3["3. Test Case Development + 4. Test Environment Setup<br/>(Тест-дизайн, дані та підготовка стенду)"]
         T3 --> T4["5. Test Execution<br/>(Smoke, тестування, баги, Retest, Regression)"]
-        T4 --> T5["6. Test Cycle Closure<br/>(Test Summary Report, ретроспектива, регрес)"]
+        T4 --> T5["6. Test Cycle Closure<br/>(Test Summary Report, метрики, ретроспектива)"]
     end
 
     S1 -.-> T1
