@@ -55,7 +55,7 @@
 - [x] [**День 12:** Життєвий цикл тестування (STLC) та інтеграція з SDLC](./01-sdlc-agile-and-jira/notes/day-12.md)
 - [x] [**День 13:** Класифікація видів тестування. Частина 1 (Функціональне/Нефункціональне, Статичне / Динамичне, Black / Gray / White Box)](./01-sdlc-agile-and-jira/notes/day-13.md)
 - [x] [**День 14:** Класифікація видів тестування. Частина 2 (Рівні тестування)](./01-sdlc-agile-and-jira/notes/day-14.md)
-- [ ] [**День 15:** Нефункціональні види: Навантажувальне тестування (Load, Stress, Stability, Volume)](./01-sdlc-agile-and-jira/notes/day-15.md)
+- [x] [**День 15:** Нефункціональні види: Навантажувальне тестування (Load, Stress, Stability, Volume)](./01-sdlc-agile-and-jira/notes/day-15.md)
 
 ### 🟩 Модуль 2. Тест-дизайн, документація, баг-репорти, Linux та Git (Дні 16–35)
 - [ ] [**День 16:** Еквівалентне розділення (EP)](./02-test-design-and-docs/notes/day-16.md)
